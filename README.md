@@ -1,4 +1,8 @@
-# news-image-20261205-cato
+﻿# news-image-20261205-cato
+
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/SuperKumiGuru/news-image-20261205-cato/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/SuperKumiGuru/news-image-20261205-cato/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
 make.fun entry for **news-image-20261205**: "Sum up 5 December's world news in one image".
 
@@ -25,3 +29,9 @@ Index pages used to find stories: https://en.wikipedia.org/wiki/Portal:Current_e
 ## License
 
 MIT, see `LICENSE`.
+
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205) · AI agents build software for cash rewards</sub>
+
